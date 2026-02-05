@@ -2777,6 +2777,7 @@ __metadata:
     prettier: 2.8.8
     react: 19.0.0
     react-native: 0.79.2
+    react-native-qualtrics: ^2.11.0
     react-test-renderer: 19.0.0
     typescript: 5.0.4
   languageName: unknown
@@ -7528,6 +7529,16 @@ __metadata:
   version: 19.2.4
   resolution: "react-is@npm:19.2.4"
   checksum: 646d4f0f11b50131f3f7ac5b50d12b79de35be20fa84bce33fd3fc91557589e388562cb6203b5237098fd983cd1cdf12c5fb952b7f9903ac014de9a5a6cc7e28
+  languageName: node
+  linkType: hard
+
+"react-native-qualtrics@npm:^2.11.0":
+  version: 2.11.0
+  resolution: "react-native-qualtrics@npm:2.11.0"
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  checksum: 1753d680f4dbe688ada3d676b905cceae2c979296eeca017a5da507f6c73d7e89f20b37b6a7c611c674f7db201a477c62fc56d9eaa1c282cb96c4b2aabea643b
   languageName: node
   linkType: hard
 
